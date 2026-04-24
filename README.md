@@ -1,39 +1,32 @@
 Loan Prediction System using Machine Learning
 
-📌 Description
+Description
 
-This project is a Loan Prediction System developed using Machine Learning and Flask. It predicts whether a loan will be approved or not based on user input data such as income, credit history, and loan amount.
+This project is about predicting whether a loan will be approved or not using Machine Learning. We built this system using Python and Flask, where the user enters details like income, loan amount, and credit history. Based on these inputs, the model gives a prediction.
 
-🎯 Objective
+Objective
 
-The objective of this project is to automate the loan approval process and provide quick and accurate predictions.
+The main aim of this project is to reduce manual work in loan approval and make the process faster and easier.
 
-⚙️ Features
+Features
 
-- User-friendly web interface
-- Loan approval prediction
-- Machine Learning model integration
-- Data handling and processing
+- Simple and easy-to-use web interface
+- Predicts loan approval
+- Uses trained Machine Learning model
+- Stores and processes user data
 
-🛠️ Technologies Used
+Technologies Used
 
 - Python
 - Flask
 - Machine Learning
 - HTML/CSS
 
-🚀 How to Run
+Team Members
 
-1. Clone the repository
-2. Install required libraries
-3. Run "app.py"
-4. Open in browser
+- kothara Lavanya
+- Jampa Aswitha
 
-👥 Team Members
+Conclusion
 
-- Lavanya
-- ashwitha
-
-📄 Conclusion
-
-This system helps in predicting loan approval efficiently and reduces manual work.
+This project helped us understand how Machine Learning can be used in real-life applications like banking systems.
