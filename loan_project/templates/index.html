@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Loan Recommendation</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f9;
+text-align:center;
+}
+
+.container{
+background:white;
+width:400px;
+margin:auto;
+margin-top:100px;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+}
+
+.result{
+font-size:20px;
+margin-top:20px;
+color:#2a5298;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>AI Loan Recommendation System</h2>
+
+<form action="/predict" method="post">
+
+<input type="number" name="income" placeholder="Annual Income" required>
+
+<input type="number" name="loan" placeholder="Loan Amount" required>
+
+<input type="number" name="credit" placeholder="CIBIL Score" required>
+
+<button type="submit">Check Loan</button>
+
+</form>
+
+<div class="result">
+{{ result }}
+</div>
+
+</div>
+
+</body>
+
+</html>

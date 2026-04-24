@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Loan AI System</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI';
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+.navbar{
+background:#1e3c72;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+}
+
+.navbar h2{
+margin:0;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+/* HERO SECTION */
+.hero{
+text-align:center;
+padding:40px;
+background:linear-gradient(to right,#1e3c72,#2a5298);
+color:white;
+}
+
+/* CARD */
+.container{
+width:400px;
+margin:auto;
+margin-top:30px;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* INPUT */
+input{
+width:90%;
+padding:12px;
+margin:8px;
+border-radius:10px;
+border:none;
+background:#f1f1f1;
+}
+
+/* BUTTON */
+button{
+background: linear-gradient(to right,#1e3c72,#2a5298);
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* RESULT */
+.result{
+margin-top:20px;
+font-weight:bold;
+font-size:18px;
+color:green;
+}
+
+/* CHATBOT */
+.chatbot{
+position:fixed;
+bottom:20px;
+right:20px;
+background:white;
+width:280px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<h2>🏦 Loan AI</h2>
+<div>
+<a href="/loan">Home</a>
+<a href="/admin">Admin</a>
+<a href="/logout">Logout</a>
+</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<h1>AI-Based Loan Recommendation System</h1>
+<p>Smart financial decisions using Machine Learning</p>
+</div>
+
+<!-- FORM -->
+<div class="container">
+
+<h3>Enter Your Details</h3>
+
+<form action="/predict" method="post">
+
+<input type="number" name="income" placeholder="Income" required>
+<input type="number" name="loan" placeholder="Loan Amount" required>
+<input type="number" name="credit" placeholder="Credit Score" required>
+
+<input type="number" name="transactions" placeholder="Transactions" required>
+<input type="number" name="spending" placeholder="Spending" required>
+<input type="number" name="savings" placeholder="Savings" required>
+
+<button type="submit">Check Loan</button>
+
+</form>
+
+<div class="result">
+{{ result }}
+</div>
+
+</div>
+
+<!-- CHATBOT -->
+<div class="chatbot">
+
+<h4>🤖 AI Assistant</h4>
+
+<input type="text" id="userInput" placeholder="Ask something...">
+<button onclick="reply()">Send</button>
+
+<p id="botReply"></p>
+
+</div>
+
+<script>
+function reply(){
+
+var input = document.getElementById("userInput").value.toLowerCase();
+var response = "";
+
+if(input.includes("loan")){
+response = "Loan approval depends on income and credit score.";
+}
+else if(input.includes("credit")){
+response = "Higher credit score improves approval chances.";
+}
+else if(input.includes("risk")){
+response = "High spending leads to high financial risk.";
+}
+else{
+response = "Ask about loan, credit, or risk.";
+}
+
+document.getElementById("botReply").innerText = response;
+document.getElementById("userInput").value = "";
+
+}
+</script>
+
+</body>
+</html>
